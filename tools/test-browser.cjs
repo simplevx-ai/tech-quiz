@@ -73,7 +73,7 @@ const url = process.argv[2] || 'http://127.0.0.1:8802/';
   await page.setInputFiles('#impf', file);
   await page.waitForTimeout(400);
   ok(await page.evaluate((b) => JSON.stringify(S) === b, before), '기록 파일 가져오기(같은 내용 복원)');
-  ok(await page.isVisible('[data-upd="1.0.2"]'), '새 버전 확인 버튼');
+  ok(await page.isVisible('[data-upd="1.0.3"]'), '새 버전 확인 버튼');
   if (url.startsWith('http')) {
     const sw = await page.evaluate(async () => { const r = await navigator.serviceWorker.getRegistration(); return !!r; });
     ok(sw, '서비스 워커 등록');

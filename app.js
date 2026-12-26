@@ -1,6 +1,6 @@
 // 하루 기술 퀴즈 — 하루 5문제(새 문제 + 틀린 문제 복습). 기록은 이 폰(localStorage)에만 저장.
 // 복습 간격: 틀리면 내일 → 맞히면 3일 뒤 → 또 맞히면 7일 뒤 → 또 맞히면 졸업
-const APP_VERSION = '1.0.2';
+const APP_VERSION = '1.0.3';
 const KEY = 'techq-state';
 const DAILY_N = 5;
 const GAPS = { 1: 3, 2: 7 }; // 복습 단계별 다음 간격(일)
